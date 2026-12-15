@@ -1,4 +1,4 @@
-Hi, I'm Ayush, a software developer. I've shipped Windows apps in Rust and C#, an Android app in Kotlin, and web tools in TypeScript. The first two below I use every day. I also send fixes upstream to [Look](https://github.com/kunkka19xx/look), the launcher Talaria forks: [one merged](https://github.com/kunkka19xx/look/pull/785), [more open](https://github.com/pulls?q=is%3Apr+author%3Astrix52+is%3Aopen).
+Hi, I'm Ayush, a software developer. I've shipped Windows apps in Rust and C#, an Android app in Kotlin, and web tools in TypeScript. The first two below I use every day. I also send fixes upstream to [Look](https://github.com/kunkka19xx/look), the launcher Talaria forks: [one merged, more open](https://github.com/kunkka19xx/look/pulls?q=is%3Apr+author%3Astrix52).
 
 ### [dictap](https://github.com/strix52/dictap)
 
