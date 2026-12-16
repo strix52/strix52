@@ -1,4 +1,4 @@
-Hi, I'm Ayush, a software developer. I've shipped Windows apps in Rust and C#, an Android app in Kotlin, and web tools in TypeScript. The first two below I use every day. I also send fixes upstream to [Look](https://github.com/kunkka19xx/look), the launcher Talaria forks: [one merged, more open](https://github.com/kunkka19xx/look/pulls?q=is%3Apr+author%3Astrix52).
+Hi, I'm Ayush, a software developer. I've shipped Windows apps in Rust and C#, an Android app in Kotlin, and web tools in TypeScript. The first two below I use every day.
 
 ### [dictap](https://github.com/strix52/dictap)
 
@@ -22,5 +22,9 @@ Rust, GPUI · [Download](https://github.com/strix52/talaria/releases/latest)
 - **[calory-track](https://github.com/strix52/calory-track)**: Android food journal. Ask any LLM to estimate a meal, paste the JSON it returns, and the app keeps the log and syncs it to Health Connect. Kotlin, Jetpack Compose.
 - **[cabinet-press](https://github.com/strix52/cabinet-press)**: my OpenAI Build Week 2026 entry (Education track). It turns five object photos and five first-person notes into a small static exhibition where every claim is labelled as evidence, testimony or interpretation. TypeScript.
 - **[study-desk](https://github.com/strix52/study-desk)**: points at a downloaded video course and gives you a week-by-week curriculum with resume, progress and notes, all offline. React, Vite, Express.
+
+### Open source
+
+- [Meiro](https://github.com/elianiva/meiro), a YouTube Music client in Go: [14 merged PRs](https://github.com/elianiva/meiro/pulls?q=is%3Apr+author%3Astrix52+is%3Amerged), including Windows media controls, Edge sign-in and opt-in MCP tools.
 
 <sub>Daily setup: Windows 11 with Komorebi, YASB and whkd.</sub>
